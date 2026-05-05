@@ -1,0 +1,194 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.container{
+    max-width: 85%;
+    margin: 0 auto;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 46px 0 91px;
+}
+ul{
+    display: flex;
+    gap: 40px;
+    cursor: pointer;
+}
+li:hover{
+color: black;
+font-weight: 750;
+}
+.ota{
+    width: 440px;
+    align-items: center;
+}
+.katta1{
+    font-weight: 700;
+    font-size: 45px;
+}
+.doda{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.paragraf1{
+    font-weight: 300;
+    font-size: 19px;
+    align-items: center;
+    text-align: center;
+    padding: 26px 0 35px;
+}
+.tugma1{
+    padding: 14px 37px;
+    background-color: transparent;
+    border-radius: 55px;
+    cursor: pointer;
+    border: 1px solid #458FF6;
+    
+    
+    color: #458FF6;
+    
+}
+.tugma1:hover{
+    background-color: #458FF6;
+    color: white;
+    border: 2px solid transparent;
+}
+.salom{
+    margin: 91px 0 61px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 35px;
+}
+.qalesiz{
+    margin: 0 232px 0 256px;
+  font-weight: 300;
+  font-size: 18px;
+  color: #7D7987;
+    text-align: center;
+    width: 952px;
+}
+
+.ota-div{
+    width: 1180px;
+   
+   display: flex;
+   margin: 35px 140px;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+.bola1{
+    width: 380px;
+background-color: aqua;
+border-radius: 20px;
+}
+.rasm1{
+padding: 68px 0 40px 38px;
+}
+h2{
+    padding: 0 0 1px 41px;
+    font-weight: 700;
+    font-size: 24px;
+}
+.card{
+    width: 280px;
+    padding-left: 41px;
+    padding-top: 20px;
+    font-weight: 300;
+    font-size: 16px;
+    padding-bottom: 28px;
+    color: #7D7987;
+}
+
+.bola2{
+    width: 380px;
+background-color: aqua;
+border-radius: 20px;
+}
+
+.bola3{
+    width: 380px;
+background-color: aqua;
+border-radius: 20px;
+}
+.bola1:hover{
+    background-color: #5A98F2;
+    color: white;
+}
+.card1{
+     width: 280px;
+    padding-left: 41px;
+    padding-top: 10px;
+    font-weight: 300;
+    font-size: 16px;
+    padding-bottom: 28px;
+    
+}
+
+.cards2{
+    width: 280px;
+    padding-left: 41px;
+    padding-top: 12px;
+    font-weight: 300;
+    font-size: 16px;
+    padding-bottom: 30px;
+    color: #7D7987;
+}
+
+.rasm4{
+    padding: 60px 0 20px 38px;
+}
+.kotta2{
+    padding: 5px 0 1px 41px;
+    font-weight: 700;
+    font-size: 24px;
+}
+.rasm3{
+    padding: 68px 0 30px 38px;
+}
+.card7{
+    width: 280px;
+    padding-left: 41px;
+    padding-top: 22px;
+    font-weight: 300;
+    font-size: 16px;
+    padding-bottom: 35px; 
+    color: #7D7987;
+}
+.card9{
+    width: 280px;
+    padding-left: 41px;
+    padding-top: 10px;
+    font-weight: 300;
+    font-size: 16px;
+    padding-bottom: 35px; 
+    color: #7D7987;
+}
+.list-style{
+    padding: 16px 51px;
+    border-radius: 55px;
+    cursor: pointer;
+    border: 1px solid #458FF6;
+    
+    
+    color: #458FF6;
+    background-color: transparent;
+    margin-top: 32px;
+    margin-right: 130px;
+    margin-bottom: 76px;
+}
+.list-style:hover{
+    color: white;
+    background-color: #458FF6;
+    border: 2px solid transparent;
+}
+.style{
+    display: flex;
+    justify-content: center;
+}
